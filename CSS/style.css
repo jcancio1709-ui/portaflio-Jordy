@@ -1,0 +1,69 @@
+/* Importa tus fuentes de Google Fonts (si las usas) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #3551f1;
+    color: white;
+    
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Animación de scroll suave (requisito) */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Ejemplo de anulación de Bootstrap */
+.btn-primary {
+    background-color: #000000; /* El color azul que elegiste */
+    border-color: #000000;
+}
+
+/* Ejemplo de animación hover (requisito) */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Eleva la tarjeta */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Agrega sombra */
+}
+.navbar-nav .nav-link {
+    color: white;
+}
+.hero-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  object-position: center top; 
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.hero-img:hover {
+  transform: scale(1.05);
+}
+#sobre-mi p {
+  text-align: justify;
+  line-height: 1.8;
+}
+
+#sobre-mi h2 {
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #fbfbfb;
+}
+
+#sobre-mi .btn {
+  border-radius: 25px;
+  padding: 10px 25px;
+  font-weight: 500;
+}
+
